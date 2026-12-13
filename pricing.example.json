@@ -1,0 +1,8 @@
+{
+  "_comment": "Preço em dólares por milhão de tokens. Preencha com os valores do plano/contrato de vocês. A chave é um trecho do nome do modelo (ex.: opus, sonnet, haiku).",
+  "models": {
+    "opus":   { "input": 0, "output": 0, "cache_write": 0, "cache_read": 0 },
+    "sonnet": { "input": 0, "output": 0, "cache_write": 0, "cache_read": 0 },
+    "haiku":  { "input": 0, "output": 0, "cache_write": 0, "cache_read": 0 }
+  }
+}

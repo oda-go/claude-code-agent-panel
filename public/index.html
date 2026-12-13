@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel dos agentes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1A0DEA"/><path d="M11 25 L20 17 L29 25" fill="none" stroke="#5CDDFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 18 L20 10 L29 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></svg>
+    <div><h1>Painel dos agentes</h1><p>O trabalho de IA do time, ao vivo</p></div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab on" data-tab="live" aria-selected="true">Ao vivo</button>
+    <button role="tab" class="tab" data-tab="metrics" aria-selected="false">Métricas</button>
+  </nav>
+  <div class="conn" id="conn"><span class="dot"></span><span id="connText">conectando…</span></div>
+</header>
+
+<main>
+  <section id="live" class="view">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="panel">
+        <div class="panel-h"><h2>Mapa</h2><span class="hint">Cada sala é um repositório. Cada mesa é uma sessão do Claude Code.</span></div>
+        <div id="map" class="map"></div>
+      </div>
+      <div class="panel feed-panel">
+        <div class="panel-h"><h2>Atividade</h2></div>
+        <ol id="feed" class="feed"></ol>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-h"><h2>Tarefas em andamento</h2><span class="hint">Sessões das últimas 24h, pelo estado do agente.</span></div>
+      <div id="board" class="board"></div>
+    </div>
+  </section>
+
+  <section id="metrics" class="view" hidden>
+    <div class="period">
+      <span>Período</span>
+      <button class="chip" data-days="7">7 dias</button>
+      <button class="chip on" data-days="14">14 dias</button>
+      <button class="chip" data-days="30">30 dias</button>
+    </div>
+    <div class="kpis" id="mkpis"></div>
+    <div class="grid2 even">
+      <div class="panel"><div class="panel-h"><h2>Pedidos e sessões por dia</h2></div><div id="chDaily" class="chart"></div></div>
+      <div class="panel"><div class="panel-h"><h2>Tokens por dia</h2></div><div id="chTokens" class="chart"></div></div>
+    </div>
+    <div class="grid3">
+      <div class="panel"><div class="panel-h"><h2>Skills mais usadas</h2></div><div id="bSkills" class="bars"></div></div>
+      <div class="panel"><div class="panel-h"><h2>Subagentes</h2></div><div id="bAgents" class="bars"></div></div>
+      <div class="panel"><div class="panel-h"><h2>Repositórios</h2></div><div id="bRepos" class="bars"></div></div>
+    </div>
+    <div class="grid2 even">
+      <div class="panel"><div class="panel-h"><h2>Pessoas</h2></div><div id="tPeople"></div></div>
+      <div class="panel"><div class="panel-h"><h2>Ferramentas</h2></div><div id="tTools"></div></div>
+    </div>
+    <div class="panel"><div class="panel-h"><h2>Modelos</h2><span class="hint" id="costHint"></span></div><div id="tModels"></div></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

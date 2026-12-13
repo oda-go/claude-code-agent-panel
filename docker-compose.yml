@@ -1,0 +1,9 @@
+services:
+  panel:
+    build: .
+    ports: ["4317:4317"]
+    env_file: .env
+    volumes: ["panel-data:/data"]
+    restart: unless-stopped
+volumes:
+  panel-data:
