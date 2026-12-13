@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-agent-panel",
+  "version": "0.1.0",
+  "description": "Painel ao vivo do trabalho dos agentes do Claude Code: hooks de captura, coletor e dashboard com métricas de uso de IA pelo time.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings server/server.mjs",
+    "dev": "node --no-warnings --watch server/server.mjs",
+    "test": "node --no-warnings --test test/*.test.mjs",
+    "simulate": "node scripts/simulate.mjs",
+    "install-hooks": "node scripts/install-hooks.mjs"
+  }
+}
